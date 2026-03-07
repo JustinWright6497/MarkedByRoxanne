@@ -8,7 +8,7 @@
     <meta http-equiv="Expires" content="0">
     <title>Marked by Roxanne - Tattoo Artist</title>
     <link rel="icon" type="image/png" href="pics/Elegant Logo Design Template With Delicate Flower Branches (Instagram Post).png.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -158,7 +158,7 @@
         async function loadServices() {
             try {
                 console.log('Loading services...');
-                const response = await fetch('services.json');
+                const response = await fetch('services.json?v=' + Date.now());
                 console.log('Response status:', response.status);
                 const services = await response.json();
                 console.log('Services loaded:', services);
@@ -182,9 +182,30 @@
                     const serviceListElement = document.createElement('ul');
                     
                     serviceList.forEach(service => {
-                        const listItem = document.createElement('li');
-                        listItem.innerHTML = `<strong>${service.name}:</strong> $${service.price}`;
-                        serviceListElement.appendChild(listItem);
+                        const priceDisplay = service.followUp 
+                            ? `$${service.price} + $${service.followUp} follow up appointment`
+                            : `$${service.price}`;
+                        
+                        if (service.options && service.options.length > 0) {
+                            const details = document.createElement('details');
+                            details.className = 'service-dropdown';
+                            details.innerHTML = `
+                                <summary class="service-dropdown-summary">
+                                    <strong>${service.name}:</strong> ${priceDisplay}
+                                    <span class="dropdown-icon" aria-hidden="true"></span>
+                                </summary>
+                                <ul class="service-options-list">
+                                    ${service.options.map(opt => 
+                                        `<li><strong>${opt.name}:</strong> $${opt.price}</li>`
+                                    ).join('')}
+                                </ul>
+                            `;
+                            serviceListElement.appendChild(details);
+                        } else {
+                            const listItem = document.createElement('li');
+                            listItem.innerHTML = `<strong>${service.name}:</strong> ${priceDisplay}`;
+                            serviceListElement.appendChild(listItem);
+                        }
                     });
                     
                     categoryDiv.appendChild(serviceListElement);

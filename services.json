@@ -2,47 +2,79 @@
     "Permanent Makeup": [
         {
             "name": "Brows",
-            "price": "600"
+            "price": "450",
+            "followUp": "150",
+            "options": [
+                { "name": "Color Boost (1-2 Years)", "price": "250" },
+                { "name": "Extended Color Boost (2+ Years)", "price": "400" }
+            ]
         },
         {
             "name": "Lip Blushing",
-            "price": "450"
+            "price": "450",
+            "followUp": "150",
+            "options": [
+                { "name": "Color Boost (1-2 Years)", "price": "250" },
+                { "name": "Extended Color Boost (2+ Years)", "price": "400" }
+            ]
         },
         {
             "name": "Tight Line Eyeliner",
-            "price": "275"
+            "price": "250",
+            "followUp": "125",
+            "options": [
+                { "name": "Color Boost (1-2 Years)", "price": "175 - 225" },
+                { "name": "Extended Color Boost (2+ Years)", "price": "200 - 300" }
+            ]
         },
         {
             "name": "Winged or Smokey Eyeliner",
-            "price": "350"
+            "price": "350",
+            "followUp": "150",
+            "options": [
+                { "name": "Color Boost (1-2 Years)", "price": "175 - $225" },
+                { "name": "Extended Color Boost (2+ Years)", "price": "200 - $300" }
+            ]
         },
         {
             "name": "Freckles, Natural Spread",
-            "price": "150"
+            "price": "250",
+            "followUp": "125",
+            "options": [
+                { "name": "Color Boost (1-2 Years)", "price": "150" }
+            ]
         },
         {
             "name": "Freckles, Small Design or Beauty Mark",
-            "price": "75"
+            "price": "100"
         }
     ],
     "Restorative": [
         {
             "name": "Inkless Stretch Mark & Scar Revision",
-            "price": "150 per session"
+            "price": "200+ per session, Priced per Area"
         },
         {
             "name": "Scar Camouflage",
-            "price": "200 per session"
+            "price": "* - Consulation Required, Priced per Area"
         }
     ],
     "Tattoo": [
         {
             "name": "Shop Minimum",
-            "price": "75"
+            "price": "100"
         },
         {
             "name": "Custom Tattoo",
-            "price": "120 per hour"
+            "price": "* - Priced per Piece"
+        },
+        {
+            "name": "Half Day Rate",
+            "price": "400"
+        },
+        {
+            "name": "Full Day Rate",
+            "price": "750"
         }
     ]
 } 
