@@ -69,12 +69,8 @@
             "price": "* - Priced per Piece"
         },
         {
-            "name": "Half Day Rate",
-            "price": "400"
-        },
-        {
             "name": "Full Day Rate",
-            "price": "750"
+            "price": "950"
         }
     ]
 } 
