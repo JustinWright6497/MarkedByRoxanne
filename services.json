@@ -3,25 +3,25 @@
         {
             "name": "Brows",
             "price": "450",
-            "followUp": "150",
+            "followUp": "225",
             "options": [
-                { "name": "Color Boost (1-2 Years)", "price": "250" },
+                { "name": "Color Boost (1-2 Years)", "price": "300" },
                 { "name": "Extended Color Boost (2+ Years)", "price": "400" }
             ]
         },
         {
             "name": "Lip Blushing",
             "price": "450",
-            "followUp": "150",
+            "followUp": "225",
             "options": [
-                { "name": "Color Boost (1-2 Years)", "price": "250" },
+                { "name": "Color Boost (1-2 Years)", "price": "300" },
                 { "name": "Extended Color Boost (2+ Years)", "price": "400" }
             ]
         },
         {
             "name": "Tight Line Eyeliner",
             "price": "250",
-            "followUp": "125",
+            "followUp": "150",
             "options": [
                 { "name": "Color Boost (1-2 Years)", "price": "175 - 225" },
                 { "name": "Extended Color Boost (2+ Years)", "price": "200 - 300" }
@@ -39,14 +39,14 @@
         {
             "name": "Freckles, Natural Spread",
             "price": "250",
-            "followUp": "125",
+            "followUp": "150",
             "options": [
                 { "name": "Color Boost (1-2 Years)", "price": "150" }
             ]
         },
         {
             "name": "Freckles, Small Design or Beauty Mark",
-            "price": "100"
+            "price": "125"
         }
     ],
     "Restorative": [
